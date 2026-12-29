@@ -1,0 +1,6 @@
+{
+  "name": "Mesa Real Hold'em",
+  "description": "Póquer Texas Hold'em 1v1 con estética, lobby de salas y barra vertical de apuesta inspirados en 8 Ball Pool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
